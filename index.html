@@ -1,0 +1,1207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- DEMO: remove noindex when site goes live -->
+<meta name="robots" content="noindex">
+<title>Airbrush Art USA &amp; Signs — Custom Airbrush, Signs &amp; Vehicle Graphics | Gulfport, FL</title>
+<meta name="description" content="Airbrush Art USA &amp; Signs in Gulfport, FL — hand-airbrushed murals, helmets, cars, motorcycles and metal art, plus custom signs, banners and boat lettering. Five-star rated. Call (727) 321-1321.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Airbrush Art USA &amp; Signs — Gulfport, FL">
+<meta property="og:description" content="Hand-airbrushed art plus custom signs, banners and boat lettering — one-of-a-kind work out of our Gulfport shop. Five-star rated on Google.">
+<meta property="og:url" content="https://wilsoninnovations.net/airbrush-art-usa-signs/">
+<meta property="og:image" content="https://wilsoninnovations.net/airbrush-art-usa-signs/assets/og-image.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2322e6ff'/%3E%3Cstop offset='.5' stop-color='%23b14bff'/%3E%3Cstop offset='1' stop-color='%23ff2ea6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%2307070b'/%3E%3Ctext x='32' y='45' font-family='Arial Black,Arial' font-weight='900' font-size='38' text-anchor='middle' fill='url(%23g)'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nabla&family=Noto+Serif+Yezidi:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Airbrush Art USA & Signs",
+  "description": "Custom airbrush art and sign shop in Gulfport, FL. Hand-airbrushed murals, helmets, cars, motorcycles and metal art, plus custom signs, banners, vehicle graphics and boat lettering.",
+  "url": "https://wilsoninnovations.net/airbrush-art-usa-signs/",
+  "image": "https://wilsoninnovations.net/airbrush-art-usa-signs/assets/og-image.jpg",
+  "telephone": "+17273211321",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1807 49th St S",
+    "addressLocality": "Gulfport",
+    "addressRegion": "FL",
+    "postalCode": "33707",
+    "addressCountry": "US"
+  },
+  "areaServed": [
+    { "@type": "City", "name": "Gulfport" },
+    { "@type": "City", "name": "St. Petersburg" },
+    { "@type": "City", "name": "Tampa" }
+  ],
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+      "opens": "09:00",
+      "closes": "17:00"
+    }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5.0",
+    "reviewCount": "33"
+  }
+}
+</script>
+<style>
+/* =========================================================================
+   AIRBRUSH ART USA & SIGNS — "SPRAY BOOTH" night-shift theme
+   Near-black canvas + living cyan / violet / magenta airbrush aurora + grain.
+   Display: Nabla (chromatic) · Body/UI: Noto Serif Yezidi
+   All motion is transform/opacity (+ one-shot blur reveals), gated behind
+   prefers-reduced-motion.
+   ========================================================================= */
+:root{
+  --ink:#07070b;
+  --ink-2:#0d0d15;
+  --ink-3:#14141f;
+
+  --paper:#f2f0f8;
+  --dim:#a5a1bd;
+
+  /* the signal — airbrush spray fade */
+  --cyan:#22e6ff;
+  --violet:#b14bff;
+  --magenta:#ff2ea6;
+  --accent-txt:#c9b5ff;
+
+  --line:rgba(177,120,255,.18);
+  --line-soft:rgba(177,120,255,.10);
+  --glass:rgba(177,120,255,.05);
+
+  --grad:linear-gradient(100deg,var(--cyan) 0%,var(--violet) 50%,var(--magenta) 100%);
+  --radius:18px;
+
+  --shadow-md:0 8px 26px rgba(0,0,0,.55), 0 28px 70px rgba(0,0,0,.5);
+  --shadow-lg:0 14px 40px rgba(0,0,0,.6), 0 48px 110px rgba(0,0,0,.55);
+  --glow-sm:0 0 0 1px rgba(177,120,255,.18), 0 10px 34px rgba(148,60,255,.24);
+  --glow-md:0 0 0 1px rgba(122,214,255,.3), 0 14px 44px rgba(148,60,255,.36), 0 4px 18px rgba(255,46,166,.22);
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+html,body{overflow-x:clip;}
+body{
+  background:var(--ink);
+  color:var(--paper);
+  font-family:"Noto Serif Yezidi",Georgia,serif;
+  font-size:17px;
+  line-height:1.62;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+img{max-width:100%;display:block;height:auto;}
+a{color:inherit;text-decoration:none;}
+button{font:inherit;color:inherit;cursor:pointer;}
+::selection{background:rgba(177,75,255,.5);color:#fff;}
+:focus-visible{
+  outline:2px solid var(--cyan);
+  outline-offset:3px;
+  box-shadow:0 0 0 6px rgba(34,230,255,.18);
+}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto;}
+  *,*::before,*::after{animation-duration:.001ms !important;transition-duration:.001ms !important;animation-iteration-count:1 !important;}
+}
+
+/* =========================================================================
+   Living background — cyan / violet / magenta airbrush aurora + film grain
+   ========================================================================= */
+.aurora{
+  position:fixed;
+  inset:0;
+  z-index:-1;
+  overflow:hidden;
+  background:
+    radial-gradient(120% 90% at 50% 0%, #0e0a1a 0%, var(--ink) 55%),
+    var(--ink);
+  pointer-events:none;
+}
+.aurora i{
+  position:absolute;
+  border-radius:50%;
+  mix-blend-mode:screen;
+}
+.aurora i:nth-child(1){
+  width:74vmax;height:74vmax;
+  top:-32vmax;left:-20vmax;
+  background:radial-gradient(circle at 50% 50%, rgba(34,230,255,.24) 0%, rgba(34,230,255,.08) 38%, transparent 64%);
+  animation:drift-a 52s ease-in-out infinite alternate;
+}
+.aurora i:nth-child(2){
+  width:66vmax;height:66vmax;
+  bottom:-30vmax;right:-22vmax;
+  background:radial-gradient(circle at 50% 50%, rgba(255,46,166,.22) 0%, rgba(255,46,166,.07) 38%, transparent 64%);
+  animation:drift-b 64s ease-in-out infinite alternate;
+}
+.aurora i:nth-child(3){
+  width:50vmax;height:50vmax;
+  top:32%;left:42%;
+  background:radial-gradient(circle at 50% 50%, rgba(148,60,255,.2) 0%, rgba(148,60,255,.06) 40%, transparent 66%);
+  animation:drift-c 74s ease-in-out infinite alternate;
+}
+@keyframes drift-a{
+  0%{transform:translate3d(0,0,0) scale(1);}
+  50%{transform:translate3d(9vw,7vh,0) scale(1.12) rotate(12deg);}
+  100%{transform:translate3d(-5vw,12vh,0) scale(.94);}
+}
+@keyframes drift-b{
+  0%{transform:translate3d(0,0,0) scale(1);}
+  50%{transform:translate3d(-10vw,-8vh,0) scale(1.15);}
+  100%{transform:translate3d(4vw,-14vh,0) scale(.92) rotate(-14deg);}
+}
+@keyframes drift-c{
+  0%{transform:translate3d(0,0,0) scale(1);opacity:.85;}
+  50%{transform:translate3d(-14vw,10vh,0) scale(1.3);opacity:1;}
+  100%{transform:translate3d(10vw,-8vh,0) scale(.9);opacity:.7;}
+}
+@media (max-width:700px){
+  .aurora i:nth-child(1){width:98vmax;height:98vmax;top:-48vmax;left:-32vmax;}
+  .aurora i:nth-child(3){display:none;}
+}
+@media (prefers-reduced-motion: reduce){
+  .aurora i{animation:none !important;}
+}
+.grain{
+  position:fixed;
+  inset:0;
+  z-index:90;
+  pointer-events:none;
+  opacity:.06;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.6'/%3E%3C/svg%3E");
+  background-size:160px 160px;
+}
+
+/* ---------- helpers ---------- */
+.display{font-family:"Nabla",system-ui,sans-serif;font-weight:400;letter-spacing:.01em;}
+.wrap{max-width:1180px;margin:0 auto;padding-left:24px;padding-right:24px;}
+.gtext{
+  background:var(--grad);
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+}
+
+/* ---------- header ---------- */
+header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(7,7,11,.62);
+  backdrop-filter:saturate(1.4) blur(16px);
+  -webkit-backdrop-filter:saturate(1.4) blur(16px);
+  border-bottom:1px solid transparent;
+  transition:border-color .25s ease,background .25s ease;
+}
+header.is-scrolled{
+  border-bottom-color:var(--line-soft);
+  background:rgba(7,7,11,.86);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;
+  padding:11px 24px;
+  display:flex;align-items:center;gap:14px;
+}
+.brand{display:flex;align-items:center;gap:12px;min-width:0;flex-shrink:1;}
+.brand-mark{
+  flex:none;
+  width:42px;height:42px;
+  border-radius:12px;
+  background:linear-gradient(135deg,#22e6ff,#b14bff 52%,#ff2ea6);
+  color:#0a0713;
+  font-family:"Nabla",system-ui,sans-serif;
+  font-size:20px;
+  display:grid;place-items:center;
+  box-shadow:0 0 20px rgba(148,60,255,.45), inset 0 1px 0 rgba(255,255,255,.5);
+}
+.brand-mark span{transform:translateY(-2px);}
+.brand-text{min-width:0;line-height:1.14;}
+.brand-name{
+  font-weight:700;
+  font-size:16.5px;letter-spacing:.01em;color:var(--paper);display:block;
+}
+.brand-sub{
+  display:block;
+  font-size:10px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;
+  color:var(--accent-txt);margin-top:2px;
+}
+.header-actions{margin-left:auto;display:flex;align-items:center;gap:10px;}
+.btn{
+  position:relative;
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  font-family:"Noto Serif Yezidi",Georgia,serif;
+  font-weight:600;font-size:15px;letter-spacing:.02em;
+  padding:13px 24px;
+  border:1px solid var(--line);
+  border-radius:100px;
+  color:var(--paper);
+  background:rgba(177,120,255,.06);
+  -webkit-backdrop-filter:blur(8px);
+  backdrop-filter:blur(8px);
+  cursor:pointer;white-space:nowrap;overflow:hidden;
+  transition:transform .2s ease,background .2s ease,box-shadow .2s ease,border-color .2s ease,color .2s ease;
+}
+.btn:hover{
+  transform:translateY(-2px);
+  border-color:rgba(122,214,255,.55);
+  background:rgba(177,120,255,.13);
+  box-shadow:0 0 22px rgba(148,60,255,.22);
+}
+.btn:active{transform:translateY(0);}
+.btn-spray{
+  background:linear-gradient(115deg,var(--cyan) 0%,var(--violet) 52%,var(--magenta) 100%);
+  background-size:200% 100%;
+  background-position:0% 0;
+  border-color:transparent;
+  color:#0a0713;
+  font-weight:700;
+  box-shadow:0 8px 26px rgba(148,60,255,.4), inset 0 1px 0 rgba(255,255,255,.4);
+  animation:btn-sheen-bg 7s linear infinite;
+}
+.btn-spray::after{
+  content:"";
+  position:absolute;
+  top:0;bottom:0;
+  left:-70%;
+  width:45%;
+  background:linear-gradient(105deg,transparent,rgba(255,255,255,.55),transparent);
+  transform:skewX(-18deg);
+  animation:btn-shine 4.2s ease-in-out infinite;
+  pointer-events:none;
+}
+@keyframes btn-sheen-bg{
+  0%{background-position:0% 0;}
+  50%{background-position:100% 0;}
+  100%{background-position:0% 0;}
+}
+@keyframes btn-shine{
+  0%,58%{left:-70%;}
+  88%,100%{left:140%;}
+}
+.btn-spray:hover{
+  background-position:60% 0;
+  box-shadow:0 12px 36px rgba(148,60,255,.5), 0 4px 16px rgba(255,46,166,.3), inset 0 1px 0 rgba(255,255,255,.5);
+  border-color:transparent;
+}
+@media (prefers-reduced-motion: reduce){
+  .btn-spray,.btn-spray::after{animation:none !important;}
+}
+.btn svg{flex:0 0 auto;}
+.call-label{display:inline;}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;}
+.hero-inner{
+  max-width:1180px;margin:0 auto;
+  padding-top:70px;padding-bottom:82px;padding-left:24px;padding-right:24px;
+  display:grid;grid-template-columns:1.04fr .96fr;gap:52px;align-items:center;
+}
+@supports (animation-timeline: scroll()){
+  @media (prefers-reduced-motion: no-preference){
+    .hero-copy{
+      animation:hero-drift linear both;
+      animation-timeline:scroll(root);
+      animation-range:0 640px;
+    }
+  }
+}
+@keyframes hero-drift{ to{transform:translateY(56px);opacity:.3;} }
+.hero::before{
+  content:"";
+  position:absolute;
+  top:-200px;right:-160px;
+  width:620px;height:620px;
+  background:radial-gradient(circle at center, rgba(34,230,255,.14), rgba(148,60,255,.06) 45%, transparent 68%);
+  pointer-events:none;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:10px;
+  font-weight:600;font-size:12px;letter-spacing:.24em;text-transform:uppercase;
+  color:var(--accent-txt);
+  border:1px solid rgba(177,120,255,.4);
+  background:rgba(177,120,255,.08);
+  -webkit-backdrop-filter:blur(8px);
+  backdrop-filter:blur(8px);
+  border-radius:100px;
+  padding:9px 18px;
+  margin-bottom:26px;
+  box-shadow:0 0 24px rgba(148,60,255,.12), inset 0 1px 0 rgba(255,255,255,.07);
+}
+.eyebrow::before{
+  content:"";width:24px;height:1.5px;flex:0 0 auto;
+  background:var(--grad);
+  box-shadow:0 0 12px rgba(122,214,255,.7);
+}
+.hero h1{
+  font-family:"Nabla",system-ui,sans-serif;
+  font-weight:400;
+  font-size:clamp(43px,6.6vw,80px);
+  line-height:1.02;
+  letter-spacing:.005em;
+  color:var(--paper);
+  margin-bottom:24px;
+  text-wrap:balance;
+}
+.hero-sub{
+  max-width:552px;font-size:19px;color:var(--dim);
+  margin-bottom:34px;
+}
+.hero-sub b{color:var(--paper);font-weight:600;}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:28px;}
+.btn-big{padding:17px 32px;font-size:16.5px;}
+.gbadge{
+  display:inline-flex;align-items:center;gap:12px;flex-wrap:wrap;
+  border:1px solid var(--line);
+  background:rgba(7,7,11,.6);
+  -webkit-backdrop-filter:blur(10px);
+  backdrop-filter:blur(10px);
+  border-radius:100px;
+  padding:10px 22px;
+  box-shadow:0 0 30px rgba(148,60,255,.1), inset 0 1px 0 rgba(255,255,255,.05);
+}
+.gbadge .stars{color:var(--cyan);font-size:18px;letter-spacing:3px;text-shadow:0 0 14px rgba(34,230,255,.55);}
+.gbadge b{color:var(--paper);font-weight:700;}
+.gbadge span{color:var(--dim);font-size:14px;font-weight:600;letter-spacing:.06em;}
+.hero-figure{position:relative;}
+.hero-figure img{
+  width:100%;height:auto;
+  aspect-ratio:4/3;
+  object-fit:cover;
+  border-radius:var(--radius);
+  border:1px solid rgba(122,214,255,.32);
+  box-shadow:var(--shadow-lg), 0 0 60px rgba(148,60,255,.2);
+}
+.hero-figure::after{
+  content:"";position:absolute;top:18px;left:18px;right:-18px;bottom:-18px;
+  border:1px solid rgba(177,120,255,.34);border-radius:var(--radius);z-index:-1;
+}
+.hero-figcap{
+  position:absolute;left:16px;bottom:16px;
+  background:rgba(7,7,11,.8);
+  -webkit-backdrop-filter:blur(8px);
+  backdrop-filter:blur(8px);
+  border:1px solid var(--line);
+  border-radius:100px;
+  color:var(--paper);
+  font-size:12.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;
+  padding:8px 18px;
+}
+
+/* ---------- marquee ---------- */
+.marquee{
+  overflow:hidden;
+  border-top:1px solid var(--line-soft);
+  border-bottom:1px solid var(--line-soft);
+  padding-top:16px;padding-bottom:16px;
+  background:rgba(177,120,255,.04);
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);
+  mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);
+}
+.marquee-track{
+  display:flex;width:max-content;
+  animation:marquee 40s linear infinite;
+  will-change:transform;
+}
+.marquee-track span{
+  flex:none;
+  font-weight:600;
+  font-size:clamp(15px,1.9vw,19px);
+  letter-spacing:.26em;
+  text-transform:uppercase;
+  color:var(--dim);
+  white-space:nowrap;
+  padding-right:.7em;
+}
+.marquee-track .tick{color:var(--accent-txt);text-shadow:0 0 14px rgba(148,60,255,.6);}
+@keyframes marquee{ to{transform:translateX(-50%);} }
+@media (prefers-reduced-motion: reduce){ .marquee-track{animation:none !important;} }
+
+/* ---------- shared section shells ---------- */
+section{position:relative;}
+.sect{padding-top:104px;padding-bottom:104px;}
+.kicker{
+  display:inline-flex;align-items:center;gap:12px;
+  font-weight:600;font-size:12px;letter-spacing:.26em;text-transform:uppercase;
+  color:var(--accent-txt);margin-bottom:16px;
+}
+.kicker::before{
+  content:"";width:26px;height:1.5px;flex:0 0 auto;
+  background:var(--grad);
+  box-shadow:0 0 12px rgba(122,214,255,.7);
+}
+h2{
+  font-family:"Nabla",system-ui,sans-serif;font-weight:400;
+  font-size:clamp(31px,4.7vw,52px);line-height:1.06;
+  letter-spacing:.005em;
+  margin-bottom:22px;
+  text-wrap:balance;
+}
+.sect-sub{color:var(--dim);font-size:19px;max-width:660px;}
+.alt{
+  background:linear-gradient(180deg,rgba(148,60,255,.08) 0%,rgba(34,230,255,.03) 30%,rgba(177,120,255,.014) 72%,transparent 100%);
+}
+.alt::before{
+  content:"";
+  position:absolute;top:0;left:0;right:0;height:1px;
+  background:linear-gradient(90deg,transparent 4%,rgba(34,230,255,.4) 28%,rgba(148,60,255,.5) 50%,rgba(255,46,166,.4) 72%,transparent 96%);
+  pointer-events:none;
+}
+
+/* ---------- reveal on scroll ---------- */
+.reveal{
+  opacity:0;
+  transform:translateY(26px) scale(.975);
+  filter:blur(7px);
+  transition:
+    opacity .8s cubic-bezier(.2,.7,.2,1),
+    transform .8s cubic-bezier(.2,.7,.2,1),
+    filter .8s cubic-bezier(.2,.7,.2,1);
+}
+.reveal.is-visible{opacity:1;transform:none;filter:none;}
+.reveal[data-d="1"]{transition-delay:.09s;}
+.reveal[data-d="2"]{transition-delay:.18s;}
+.reveal[data-d="3"]{transition-delay:.27s;}
+.svc-grid > .reveal:nth-child(2),
+.why-grid > .reveal:nth-child(2),
+.rev-grid > .reveal:nth-child(3n+2){transition-delay:.1s;}
+.svc-grid > .reveal:nth-child(3),
+.why-grid > .reveal:nth-child(3),
+.rev-grid > .reveal:nth-child(3n){transition-delay:.2s;}
+.svc-grid > .reveal:nth-child(4){transition-delay:.3s;}
+@media (prefers-reduced-motion: reduce){
+  .reveal{opacity:1 !important;transform:none !important;filter:none !important;}
+}
+
+/* ---------- services ---------- */
+.svc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:48px;}
+.svc-card{
+  position:relative;
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  background:linear-gradient(180deg,rgba(177,120,255,.08),rgba(177,120,255,.02) 50%),rgba(13,13,21,.7);
+  -webkit-backdrop-filter:blur(10px);
+  backdrop-filter:blur(10px);
+  padding-top:32px;padding-bottom:32px;padding-left:26px;padding-right:26px;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.05);
+  transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease;
+}
+.svc-card:hover{
+  transform:translateY(-5px);
+  border-color:rgba(122,214,255,.45);
+  box-shadow:var(--shadow-lg),var(--glow-md);
+}
+.svc-num{
+  font-family:"Nabla",system-ui,sans-serif;
+  font-size:15px;letter-spacing:.1em;
+  display:block;margin-bottom:16px;
+}
+.svc-icon{
+  width:52px;height:52px;
+  border-radius:14px;
+  border:1px solid rgba(122,214,255,.35);
+  background:rgba(34,230,255,.08);
+  display:grid;place-items:center;
+  color:var(--cyan);
+  margin-bottom:20px;
+  box-shadow:0 0 18px rgba(34,230,255,.14), inset 0 1px 0 rgba(255,255,255,.08);
+}
+.svc-card h3{
+  font-weight:700;
+  font-size:21px;line-height:1.15;margin-bottom:11px;color:var(--paper);
+}
+.svc-card p{color:var(--dim);font-size:16px;}
+
+/* ---------- featured spotlight ---------- */
+.feat-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;margin-top:8px;}
+.feat-copy p{font-size:19px;color:var(--dim);margin-bottom:18px;}
+.feat-copy p b{color:var(--paper);font-weight:600;}
+.pull{
+  border-left:2px solid transparent;
+  border-image:var(--grad) 1;
+  padding-left:22px;
+  font-style:italic;
+  font-size:22px;color:var(--paper);
+  margin-top:8px;margin-bottom:26px;line-height:1.45;
+}
+.feat-figure{position:relative;justify-self:center;max-width:560px;width:100%;}
+.feat-figure img{
+  width:100%;height:auto;
+  aspect-ratio:4/3;
+  object-fit:cover;
+  border-radius:var(--radius);
+  border:1px solid rgba(122,214,255,.32);
+  box-shadow:var(--shadow-lg), 0 0 60px rgba(148,60,255,.18);
+}
+.feat-figure::after{
+  content:"";position:absolute;top:-16px;right:-16px;left:16px;bottom:16px;
+  border:1px solid rgba(177,120,255,.34);border-radius:var(--radius);z-index:-1;
+}
+.feat-tag{
+  position:absolute;left:16px;top:16px;
+  background:linear-gradient(110deg,var(--cyan),var(--violet));
+  color:#0a0713;
+  font-weight:700;font-size:12px;letter-spacing:.1em;text-transform:uppercase;
+  padding:8px 16px;border-radius:100px;
+  box-shadow:0 3px 18px rgba(148,60,255,.5);
+}
+
+/* ---------- gallery ---------- */
+.gal-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:230px;gap:14px;margin-top:48px;
+}
+.gal-grid figure{
+  overflow:hidden;position:relative;margin:0;
+  border:1px solid var(--line);
+  border-radius:14px;
+  transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease;
+}
+.gal-grid figure:hover{
+  transform:translateY(-4px);
+  border-color:rgba(122,214,255,.45);
+  box-shadow:var(--shadow-md),var(--glow-sm);
+  z-index:2;
+}
+.gal-grid img{width:100%;height:100%;object-fit:cover;transition:transform .55s ease;}
+.gal-grid figure:hover img{transform:scale(1.06);}
+.gal-cap{
+  position:absolute;left:0;bottom:0;right:0;
+  padding:26px 16px 12px;
+  font-size:12.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;
+  color:#fff;
+  background:linear-gradient(180deg,transparent,rgba(5,5,9,.82));
+  pointer-events:none;
+}
+.g-wide{grid-column:span 2;}
+.g-tall{grid-row:span 2;}
+
+/* ---------- why us ---------- */
+.why-wrap{display:grid;grid-template-columns:.92fr 1.08fr;gap:56px;align-items:center;}
+.why-img{position:relative;}
+.why-img img{
+  width:100%;height:auto;
+  aspect-ratio:3/4;
+  object-fit:cover;
+  border-radius:var(--radius);
+  border:1px solid rgba(122,214,255,.3);
+  box-shadow:var(--shadow-md), 0 0 44px rgba(148,60,255,.15);
+}
+.why-img::after{
+  content:"";position:absolute;top:18px;left:18px;right:-18px;bottom:-18px;
+  border:1px solid rgba(177,120,255,.32);border-radius:var(--radius);z-index:-1;
+}
+.why-cap{
+  position:absolute;left:0;bottom:0;
+  background:linear-gradient(110deg,var(--violet),var(--magenta));
+  color:#0a0713;
+  font-weight:700;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;
+  padding:10px 20px;
+  border-top-right-radius:14px;
+  border-bottom-left-radius:var(--radius);
+  box-shadow:0 -3px 24px rgba(148,60,255,.3);
+}
+.why-grid{display:grid;gap:16px;margin-top:38px;}
+.why-card{
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  background:linear-gradient(180deg,rgba(177,120,255,.06),rgba(177,120,255,.015) 55%),rgba(13,13,21,.62);
+  -webkit-backdrop-filter:blur(8px);
+  backdrop-filter:blur(8px);
+  padding-top:24px;padding-bottom:24px;padding-left:26px;padding-right:26px;
+  display:flex;gap:18px;align-items:flex-start;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.05);
+  transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease;
+}
+.why-card:hover{
+  transform:translateY(-4px);
+  border-color:rgba(122,214,255,.4);
+  box-shadow:var(--shadow-md),var(--glow-sm);
+}
+.why-num{
+  font-family:"Nabla",system-ui,sans-serif;
+  font-size:26px;line-height:1.2;flex:0 0 auto;
+}
+.why-card h3{
+  font-weight:700;
+  font-size:20px;margin-bottom:6px;color:var(--paper);
+}
+.why-card p{color:var(--dim);font-size:16px;}
+
+/* ---------- stat band ---------- */
+.band{
+  position:relative;
+  background:linear-gradient(100deg,#1a0f3a 0%,var(--violet) 28%,var(--cyan) 52%,var(--magenta) 78%,#2a0f36 100%);
+  color:#0a0713;overflow:hidden;
+}
+.band::before,.band::after{
+  content:"";position:absolute;left:0;right:0;height:1px;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.85) 50%,transparent);
+}
+.band::before{top:0;}
+.band::after{bottom:0;}
+.band-inner{
+  max-width:1180px;margin:0 auto;
+  padding-top:50px;padding-bottom:50px;padding-left:24px;padding-right:24px;
+  display:flex;align-items:center;justify-content:center;gap:24px;flex-wrap:wrap;text-align:center;
+}
+.band .display{font-size:clamp(24px,3.4vw,40px);line-height:1.1;}
+.band .band-txt{font-family:"Noto Serif Yezidi",serif;font-weight:700;font-size:clamp(20px,2.6vw,30px);letter-spacing:.01em;}
+.band-div{width:9px;height:9px;background:#0a0713;transform:rotate(45deg);flex:0 0 auto;}
+.band p{font-size:15px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;width:100%;margin-top:6px;opacity:.82;}
+
+/* ---------- service area ---------- */
+.area-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;}
+.area-copy p{font-size:19px;color:var(--dim);margin-bottom:18px;}
+.area-copy p b{color:var(--paper);font-weight:600;}
+.area-list{
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  background:linear-gradient(180deg,rgba(177,120,255,.06),rgba(177,120,255,.015) 55%),rgba(13,13,21,.62);
+  -webkit-backdrop-filter:blur(8px);
+  backdrop-filter:blur(8px);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.05), var(--shadow-md);
+  overflow:hidden;
+}
+.area-row{
+  display:flex;align-items:center;gap:18px;
+  padding-top:24px;padding-bottom:24px;padding-left:30px;padding-right:30px;
+  border-top:1px solid var(--line-soft);
+}
+.area-row:first-child{border-top:none;}
+.area-row svg{flex:0 0 auto;color:var(--cyan);filter:drop-shadow(0 0 6px rgba(34,230,255,.5));}
+.area-row .rowh{font-weight:700;font-size:20px;color:var(--paper);}
+.area-row span{color:var(--dim);font-size:15px;letter-spacing:.02em;}
+
+/* ---------- reviews ---------- */
+.rev-head{display:flex;align-items:flex-end;justify-content:space-between;gap:30px;flex-wrap:wrap;}
+.rev-score{display:flex;align-items:center;gap:18px;}
+.rev-score .display{
+  font-size:60px;line-height:1;
+}
+.rev-score .stars{color:var(--cyan);font-size:24px;letter-spacing:3px;text-shadow:0 0 16px rgba(34,230,255,.55);}
+.rev-score span{display:block;color:var(--dim);font-weight:600;letter-spacing:.06em;font-size:13.5px;margin-top:4px;}
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:46px;}
+.rev-card{
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  background:linear-gradient(180deg,rgba(177,120,255,.055),rgba(177,120,255,.013) 50%),rgba(11,11,17,.72);
+  -webkit-backdrop-filter:blur(10px);
+  backdrop-filter:blur(10px);
+  padding-top:30px;padding-bottom:30px;padding-left:28px;padding-right:28px;
+  display:flex;flex-direction:column;gap:15px;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.05);
+  transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease;
+}
+.rev-card:hover{
+  transform:translateY(-4px);
+  border-color:rgba(122,214,255,.4);
+  box-shadow:var(--shadow-md),var(--glow-sm);
+}
+.rev-card .stars{color:var(--cyan);font-size:16px;letter-spacing:2px;text-shadow:0 0 12px rgba(34,230,255,.5);}
+.rev-card p{font-size:16.5px;color:var(--paper);font-style:italic;line-height:1.6;}
+.rev-card cite{font-style:normal;font-weight:700;letter-spacing:.06em;font-size:13.5px;color:var(--accent-txt);margin-top:auto;}
+
+/* ---------- contact ---------- */
+.contact-card{
+  position:relative;
+  border:1px solid transparent;
+  border-radius:26px;
+  overflow:hidden;
+  background:
+    linear-gradient(180deg,#140f26,#0a0812) padding-box,
+    linear-gradient(135deg,rgba(34,230,255,.55),rgba(148,60,255,.5) 45%,rgba(255,46,166,.55)) border-box;
+  box-shadow:var(--shadow-lg), 0 0 80px rgba(148,60,255,.18);
+  padding-top:62px;padding-bottom:62px;padding-left:34px;padding-right:34px;
+  text-align:center;
+}
+.contact-card::before{
+  content:"";position:absolute;inset:auto -80px -160px auto;
+  width:430px;height:430px;
+  background:radial-gradient(circle at center,rgba(255,46,166,.24),rgba(148,60,255,.1) 48%,transparent 68%);
+  pointer-events:none;
+}
+.contact-card::after{
+  content:"";position:absolute;top:-140px;left:-110px;
+  width:360px;height:360px;
+  background:radial-gradient(circle at center,rgba(34,230,255,.16),transparent 62%);
+  pointer-events:none;
+}
+.contact-card > *{position:relative;z-index:1;}
+.contact-card .kicker{justify-content:center;}
+.contact-phone{
+  display:inline-block;
+  font-family:"Nabla",system-ui,sans-serif;
+  font-size:clamp(34px,6vw,60px);
+  line-height:1.1;
+  margin-top:8px;margin-bottom:12px;
+}
+.contact-sub{color:var(--dim);font-size:18px;max-width:540px;margin-left:auto;margin-right:auto;margin-bottom:32px;}
+.contact-ctas{display:flex;justify-content:center;flex-wrap:wrap;gap:14px;}
+.contact-fine{margin-top:24px;color:var(--dim);font-size:13.5px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;}
+
+/* ---------- footer ---------- */
+footer{
+  position:relative;
+  background:linear-gradient(180deg,rgba(20,15,38,.5),rgba(5,5,8,.96));
+}
+footer::before{
+  content:"";position:absolute;top:0;left:0;right:0;height:1px;
+  background:linear-gradient(90deg,transparent 4%,rgba(34,230,255,.32) 28%,rgba(148,60,255,.5) 50%,rgba(255,46,166,.32) 72%,transparent 96%);
+}
+.foot-inner{
+  max-width:1180px;margin:0 auto;
+  padding-top:66px;padding-bottom:32px;padding-left:24px;padding-right:24px;
+}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:44px;margin-bottom:48px;}
+.foot-brand{display:flex;align-items:center;gap:12px;margin-bottom:18px;}
+.foot-grid p{color:var(--dim);font-size:16px;max-width:330px;}
+.foot-h{font-weight:700;font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent-txt);margin-bottom:18px;}
+.foot-list{list-style:none;}
+.foot-list li{margin-bottom:12px;font-size:16px;color:var(--dim);}
+.foot-list a:hover{color:var(--accent-txt);}
+.foot-bottom{
+  border-top:1px solid var(--line-soft);
+  padding-top:24px;
+  display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  color:var(--dim);font-size:14px;letter-spacing:.02em;
+}
+.foot-bottom a{color:var(--paper);}
+.foot-bottom a:hover{color:var(--accent-txt);}
+
+/* ---------- responsive ---------- */
+@media (max-width:980px){
+  .hero-inner{grid-template-columns:1fr;gap:44px;padding-top:56px;padding-bottom:72px;}
+  .hero-figure{max-width:560px;}
+  .svc-grid{grid-template-columns:repeat(2,1fr);}
+  .feat-grid,.why-wrap,.area-grid{grid-template-columns:1fr;gap:46px;}
+  .why-img{max-width:460px;}
+  .rev-grid{grid-template-columns:1fr;}
+  .gal-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:200px;}
+  .foot-grid{grid-template-columns:1fr;gap:34px;}
+}
+@media (max-width:600px){
+  body{font-size:16px;}
+  .sect{padding-top:72px;padding-bottom:72px;}
+  .brand-mark{width:38px;height:38px;font-size:18px;}
+  .brand-name{font-size:14px;white-space:normal;max-width:160px;line-height:1.08;}
+  .brand-sub{font-size:8.5px;letter-spacing:.2em;white-space:nowrap;}
+  .brand-sub .brand-sub-city{display:none;}
+  .header-actions{margin-left:auto;}
+  .call-label{display:none;}
+  .btn-call{padding:12px 13px;}
+  .btn{padding:12px 18px;font-size:14px;}
+  .hero-ctas .btn{width:100%;}
+  .hero-figure::after{top:12px;left:12px;right:-12px;bottom:-12px;}
+  .svc-grid{grid-template-columns:1fr;}
+  .gal-grid{gap:10px;grid-auto-rows:165px;}
+  .g-wide{grid-column:span 2;}
+  .rev-head{flex-direction:column;align-items:flex-start;}
+  .gbadge{padding:10px 18px;gap:10px;}
+  .gbadge span{font-size:12px;}
+  .gbadge .stars{font-size:16px;}
+  .contact-card{padding-left:22px;padding-right:22px;padding-top:46px;padding-bottom:46px;}
+  .area-row{padding-left:22px;padding-right:22px;}
+  .why-img::after{top:12px;left:12px;right:-12px;bottom:-12px;}
+  .feat-figure::after{top:-10px;right:-10px;left:10px;bottom:10px;}
+}
+</style>
+</head>
+<body>
+
+<!-- living background: cyan/violet/magenta airbrush aurora + film grain (decorative) -->
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ============ HEADER ============ -->
+<header>
+  <div class="header-inner">
+    <a class="brand" href="#top" aria-label="Airbrush Art USA & Signs home">
+      <span class="brand-mark" aria-hidden="true"><span>A</span></span>
+      <span class="brand-text">
+        <span class="brand-name">Airbrush Art USA</span>
+        <span class="brand-sub">&amp; Signs<span class="brand-sub-city"> · Gulfport</span></span>
+      </span>
+    </a>
+    <div class="header-actions">
+      <a class="btn btn-call" href="tel:+17273211321" aria-label="Call Airbrush Art USA & Signs at (727) 321-1321">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.24.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2z"/></svg>
+        <span class="call-label">(727) 321-1321</span>
+      </a>
+      <a class="btn btn-spray" href="#contact">Get a Quote</a>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <span class="eyebrow">Airbrush Art · Custom Signs · Gulfport, FL</span>
+      <h1>Custom art that turns heads.</h1>
+      <p class="hero-sub">Hand-airbrushed <b>murals, helmets, cars, motorcycles and metal art</b> — plus custom signs, banners and boat lettering. One-of-a-kind work out of our Gulfport shop.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-spray btn-big" href="tel:+17273211321">Call the Shop</a>
+        <a class="btn btn-big" href="#work">See the Work</a>
+      </div>
+      <div class="gbadge">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <span><b>5.0</b> · 33 Google reviews</span>
+      </div>
+    </div>
+    <div class="hero-figure reveal" data-d="1">
+      <img src="assets/hero-mahi.jpg" alt="Custom airbrushed metal mahi-mahi fish art in neon green and yellow, mounted on a slate wall" fetchpriority="high" width="1400" height="1050">
+      <span class="hero-figcap">Airbrushed metal art · our shop</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Airbrush Art</span><span class="tick">✦</span>
+    <span>Custom Signs</span><span class="tick">✦</span>
+    <span>Boat Lettering</span><span class="tick">✦</span>
+    <span>Vehicle Graphics</span><span class="tick">✦</span>
+    <span>Murals</span><span class="tick">✦</span>
+    <span>Helmets</span><span class="tick">✦</span>
+    <span>Metal Art</span><span class="tick">✦</span>
+    <span>Banners</span><span class="tick">✦</span>
+    <span>Airbrush Art</span><span class="tick">✦</span>
+    <span>Custom Signs</span><span class="tick">✦</span>
+    <span>Boat Lettering</span><span class="tick">✦</span>
+    <span>Vehicle Graphics</span><span class="tick">✦</span>
+    <span>Murals</span><span class="tick">✦</span>
+    <span>Helmets</span><span class="tick">✦</span>
+    <span>Metal Art</span><span class="tick">✦</span>
+    <span>Banners</span><span class="tick">✦</span>
+  </div>
+</div>
+
+<!-- ============ SERVICES ============ -->
+<section class="sect" id="services">
+  <div class="wrap">
+    <p class="kicker reveal">What We Do</p>
+    <h2 class="reveal" data-d="1">One shop. Endless custom work.</h2>
+    <p class="sect-sub reveal" data-d="2">From freehand airbrush art to designed-and-printed signage, everything comes out of our Gulfport shop — designed with you, then built to last.</p>
+    <div class="svc-grid">
+      <div class="svc-card reveal">
+        <span class="svc-num">No. 01</span>
+        <span class="svc-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>
+        </span>
+        <h3>Airbrush Art</h3>
+        <p>Freehand custom artwork on helmets, cars, motorcycles, boats and metal art — murals and one-of-a-kind pieces you won't find anywhere else.</p>
+      </div>
+      <div class="svc-card reveal">
+        <span class="svc-num">No. 02</span>
+        <span class="svc-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="12" rx="1.5"/><path d="M7 21h10M12 17v4M7 9h6M7 12h10"/></svg>
+        </span>
+        <h3>Custom Signs &amp; Banners</h3>
+        <p>Storefront signs, business signage and banners — designed, printed and ready to hang. Eye-catching work at a price we quote up front.</p>
+      </div>
+      <div class="svc-card reveal">
+        <span class="svc-num">No. 03</span>
+        <span class="svc-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18c3 0 3-2 6-2s3 2 6 2 3-2 6-2"/><path d="M3 18l3-11 5 4 4-6 6 13"/></svg>
+        </span>
+        <h3>Boat Lettering &amp; Decals</h3>
+        <p>Names, hailing ports, registration and custom graphics for your boat — designed and printed to look sharp on the water and stand up to the sun.</p>
+      </div>
+      <div class="svc-card reveal">
+        <span class="svc-num">No. 04</span>
+        <span class="svc-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l1.5-4.5A2 2 0 0 1 8.4 7h7.2a2 2 0 0 1 1.9 1.5L19 13v5a1 1 0 0 1-1 1h-1a1 1 0 0 1-1-1v-1H8v1a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1z"/><path d="M5 13h14"/><circle cx="7.5" cy="16" r="0"/></svg>
+        </span>
+        <h3>Vehicle Graphics &amp; Decals</h3>
+        <p>Turn your car or work truck into a rolling billboard — custom decals, lettering and business branding that gets you noticed everywhere you park.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEATURED SPOTLIGHT ============ -->
+<section class="sect alt" id="work">
+  <div class="wrap">
+    <div class="feat-grid">
+      <div class="feat-copy reveal">
+        <p class="kicker">Featured Work</p>
+        <h2>If you can dream it, we can airbrush it.</h2>
+        <p>Every piece is real work from our own shop — <b>hand-airbrushed, never a stock decal</b>. This motorcycle fairing is a full freehand comic-hero scene, sprayed and cleared to a mirror shine.</p>
+        <div class="pull">"He has done boats, murals, helmets, cars, motorcycles — you name it. His work definitely speaks for itself."</div>
+        <p>Helmets, metal fish art, boat names, storefront signs — <b>we've sprayed and printed it all</b> for customers across Tampa Bay.</p>
+      </div>
+      <div class="feat-figure reveal" data-d="1">
+        <img src="assets/feature-justice.jpg" alt="Motorcycle fairing hand-airbrushed with a full comic superhero scene" loading="lazy" width="1400" height="1050">
+        <span class="feat-tag">Freehand · Motorcycle</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="sect" id="gallery">
+  <div class="wrap">
+    <p class="kicker reveal">Recent Projects</p>
+    <h2 class="reveal" data-d="1">Straight off the spray booth.</h2>
+    <div class="gal-grid">
+      <figure class="g-tall reveal"><img src="assets/gal-helmet.jpg" alt="Cycling time-trial helmet airbrushed with red, white and blue flames and a custom name" loading="lazy"><figcaption class="gal-cap">Airbrushed helmet</figcaption></figure>
+      <figure class="reveal"><img src="assets/gal-boat-hurricane.jpg" alt="Boat with a custom pirate-baby decal and Hurricane lettering" loading="lazy"><figcaption class="gal-cap">Boat decals</figcaption></figure>
+      <figure class="reveal"><img src="assets/gal-sign-paciugo.jpg" alt="Custom storefront sign for a gelato caffe" loading="lazy"><figcaption class="gal-cap">Storefront sign</figcaption></figure>
+      <figure class="g-wide reveal"><img src="assets/gal-car-decals.jpg" alt="Before and after of a car with custom business decals and lettering applied" loading="lazy"><figcaption class="gal-cap">Vehicle branding · before &amp; after</figcaption></figure>
+      <figure class="reveal"><img src="assets/gal-boat-arr.jpg" alt="Boat transom with custom name lettering and pirate-baby graphics" loading="lazy"><figcaption class="gal-cap">Boat lettering</figcaption></figure>
+      <figure class="g-wide reveal"><img src="assets/gal-boat-moxie.jpg" alt="Sailboat with custom Moxie boat-name decals on the hull" loading="lazy"><figcaption class="gal-cap">Custom boat name decals</figcaption></figure>
+      <figure class="reveal"><img src="assets/gal-sign-tour.jpg" alt="Custom printed A-frame sidewalk sign for a local tour company" loading="lazy"><figcaption class="gal-cap">Printed signage</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY US ============ -->
+<section class="sect alt" id="why">
+  <div class="wrap">
+    <div class="why-wrap">
+      <div class="why-img reveal">
+        <img src="assets/gal-helmet.jpg" alt="Custom airbrushed cycling helmet with a rider's name in bold lettering" loading="lazy">
+        <span class="why-cap">Custom &amp; personal</span>
+      </div>
+      <div class="reveal" data-d="1">
+        <p class="kicker">Why Airbrush Art USA</p>
+        <h2>Real art. Real signs. Done right.</h2>
+        <div class="why-grid">
+          <div class="why-card">
+            <span class="why-num" aria-hidden="true">I</span>
+            <div>
+              <h3>Genuinely Hand-Airbrushed</h3>
+              <p>Not a peel-and-stick print — real freehand artwork, so every helmet, hood and mural is truly one of a kind.</p>
+            </div>
+          </div>
+          <div class="why-card">
+            <span class="why-num" aria-hidden="true">II</span>
+            <div>
+              <h3>Design, Print &amp; Install</h3>
+              <p>Concept to finished piece, all in-house — we help you design it, then build and apply it so it's ready to show off.</p>
+            </div>
+          </div>
+          <div class="why-card">
+            <span class="why-num" aria-hidden="true">III</span>
+            <div>
+              <h3>Fast &amp; Fairly Priced</h3>
+              <p>Customers tell us the same thing again and again: quick turnaround, and exactly the price we quoted — no surprises.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BAND ============ -->
+<section class="band">
+  <div class="band-inner">
+    <span class="display">5.0</span>
+    <span class="band-div" aria-hidden="true"></span>
+    <span class="band-txt">33 Five-Star Reviews</span>
+    <span class="band-div" aria-hidden="true"></span>
+    <span class="band-txt">Gulfport, FL</span>
+    <p>Call or text (727) 321-1321 to start your custom project.</p>
+  </div>
+</section>
+
+<!-- ============ SERVICE AREA / VISIT ============ -->
+<section class="sect" id="area">
+  <div class="wrap">
+    <div class="area-grid">
+      <div class="area-copy reveal">
+        <p class="kicker">Find Us</p>
+        <h2>A local Gulfport shop.</h2>
+        <p>Stop in, talk through your idea, and see the work up close. We're right on 49th Street South in Gulfport — serving customers across <b>St.&nbsp;Petersburg, Tampa and the greater Tampa Bay area</b>.</p>
+        <p>Not sure what you need yet? <b>Give us a call</b> — we'll help you figure it out.</p>
+      </div>
+      <div class="area-list reveal" data-d="1">
+        <div class="area-row">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+          <div><span class="rowh">1807 49th St S, Gulfport</span><br><span>Our shop — FL 33707</span></div>
+        </div>
+        <div class="area-row">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+          <div><span class="rowh">St. Petersburg &amp; Tampa Bay</span><br><span>Customers across the bay</span></div>
+        </div>
+        <div class="area-row">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 8a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm0-6a10 10 0 0 0-1 19.95V22h2v-.05A10 10 0 0 0 12 2zm0 3a1 1 0 0 1 1 1 1 1 0 0 1-2 0 1 1 0 0 1 1-1z"/><path d="M11 6h2v6h-2z"/></svg>
+          <div><span class="rowh">Mon–Fri · 9 AM–5 PM</span><br><span>Closed Saturday &amp; Sunday</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REVIEWS ============ -->
+<section class="sect alt" id="reviews">
+  <div class="wrap">
+    <div class="rev-head">
+      <div class="reveal">
+        <p class="kicker">What Customers Say</p>
+        <h2 style="margin-bottom:0;">Loved by the people we work for.</h2>
+      </div>
+      <div class="rev-score reveal" data-d="1">
+        <div>
+          <div class="display">5.0</div>
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <span>33 Google reviews</span>
+        </div>
+      </div>
+    </div>
+    <div class="rev-grid">
+      <div class="rev-card reveal">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <p>"Erik and the gang did a great job of assisting with designing and printing the signage for our boat. Great job, timely and perfectly priced. If I could give them 6 stars I would."</p>
+        <cite>— Jeff M.</cite>
+      </div>
+      <div class="rev-card reveal">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <p>"Great experience! Met with Q &amp; Erik about airbrushing one of my metal fish art pieces. I couldn't have picked a better company. The Mahi came out looking awesome! Professional, polite and very talented."</p>
+        <cite>— DF, Creative Metals Design</cite>
+      </div>
+      <div class="rev-card reveal">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <p>"Eric is an amazing artist. I'm a cyclist and had my time-trial helmet painted — I told him what I had in mind and gave him permission to run away with his talent. I was totally floored by the amazing helmet. His work definitely speaks for itself!"</p>
+        <cite>— Monica S.</cite>
+      </div>
+      <div class="rev-card reveal">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <p>"Local Gulfport, FL shop. Did exactly what I wanted, when I wanted, for the price they quoted — which was so very reasonable! I highly recommend you use this company for your sign needs. Mine are beautiful!"</p>
+        <cite>— Metria</cite>
+      </div>
+      <div class="rev-card reveal">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <p>"They delivered exactly what I needed at a fair price. The service experience was great and the work was done fast! I would definitely use them again and recommend them to others."</p>
+        <cite>— Discover Florida Tours</cite>
+      </div>
+      <div class="rev-card reveal">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <p>"Totally professional shop, quick turnaround, and amazing work. He has done boats, murals, helmets, cars, motorcycles — you name it. I highly recommend anyone looking for any type of airbrush to check them out."</p>
+        <cite>— Monica S.</cite>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="sect" id="contact">
+  <div class="wrap">
+    <div class="contact-card reveal">
+      <p class="kicker">Start Your Project</p>
+      <h2>Let's make something custom.</h2>
+      <a class="contact-phone" href="tel:+17273211321">(727) 321-1321</a>
+      <p class="contact-sub">Call or text to talk through your airbrush art, custom sign, boat lettering or vehicle graphics. Free quotes — right here in Gulfport.</p>
+      <div class="contact-ctas">
+        <a class="btn btn-spray btn-big" href="tel:+17273211321">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.24.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2z"/></svg>
+          Call Now
+        </a>
+        <a class="btn btn-big" href="sms:+17273211321">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2z"/></svg>
+          Text Us
+        </a>
+      </div>
+      <p class="contact-fine">Free quotes · Gulfport, FL · Mon–Fri 9–5</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="foot-inner">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">
+          <span class="brand-mark" aria-hidden="true"><span>A</span></span>
+          <span class="brand-text">
+            <span class="brand-name">Airbrush Art USA</span>
+            <span class="brand-sub">&amp; Signs · Gulfport</span>
+          </span>
+        </div>
+        <p>Custom airbrush art, signs, banners, boat lettering and vehicle graphics — hand-crafted out of our Gulfport, FL shop for customers across Tampa Bay.</p>
+      </div>
+      <div>
+        <p class="foot-h">Contact</p>
+        <ul class="foot-list">
+          <li><a href="tel:+17273211321">(727) 321-1321</a></li>
+          <li><a href="sms:+17273211321">Text us</a></li>
+          <li>1807 49th St S<br>Gulfport, FL 33707</li>
+        </ul>
+      </div>
+      <div>
+        <p class="foot-h">What We Do</p>
+        <ul class="foot-list">
+          <li>Airbrush Art &amp; Murals</li>
+          <li>Custom Signs &amp; Banners</li>
+          <li>Boat Lettering &amp; Decals</li>
+          <li>Vehicle Graphics</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Airbrush Art USA &amp; Signs · Gulfport, FL · Five-star rated</span>
+      <span>Website by <a href="https://wilsoninnovations.net" target="_blank" rel="noopener">Wilson Innovations</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* header scrolled state */
+  var header = document.querySelector("header");
+  function onScroll() {
+    if (header) header.classList.toggle("is-scrolled", window.scrollY > 8);
+  }
+  onScroll();
+  window.addEventListener("scroll", onScroll, { passive: true });
+
+  /* scroll reveals: one-shot blur/transform */
+  var reveals = Array.prototype.slice.call(document.querySelectorAll(".reveal"));
+  if (reduceMotion || !("IntersectionObserver" in window)) {
+    reveals.forEach(function (el) { el.classList.add("is-visible"); });
+  } else {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          io.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: "0px 0px 12% 0px", threshold: 0 });
+    reveals.forEach(function (el) { io.observe(el); });
+
+    /* safety net: momentum scrolling can outrun the observer */
+    var sweepTimer = null;
+    var sweep = function () {
+      sweepTimer = null;
+      var vh = window.innerHeight;
+      reveals = reveals.filter(function (el) {
+        if (el.classList.contains("is-visible")) return false;
+        if (el.getBoundingClientRect().top < vh) {
+          el.classList.add("is-visible");
+          io.unobserve(el);
+          return false;
+        }
+        return true;
+      });
+    };
+    window.addEventListener("scroll", function () {
+      if (!sweepTimer) sweepTimer = setTimeout(sweep, 90);
+    }, { passive: true });
+  }
+})();
+</script>
+</body>
+</html>
